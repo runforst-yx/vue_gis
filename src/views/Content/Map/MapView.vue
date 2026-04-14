@@ -14,11 +14,4 @@
   </div>
 </template>
 
-<style scoped lang="scss">
-.map-page {
-  :deep(.el-card__body) {
-    height: 100%;
-    box-sizing: border-box;
-  }
-}
-</style>
+<style scoped lang="scss" src="../../views.scss"></style>

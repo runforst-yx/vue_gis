@@ -1,0 +1,134 @@
+/* 引用文件: src/views/Content/Main/HomeView.vue */
+.home-intro {
+  margin: 0;
+  font-size: 14px;
+  color: var(--el-text-color-secondary);
+
+  span {
+    font-weight: 600;
+    color: var(--el-color-primary);
+  }
+}
+
+/* 引用文件: src/views/Content/Map/MapView.vue */
+.map-page {
+  :deep(.el-card__body) {
+    height: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.login-page,
+.register-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  background: linear-gradient(135deg, #5a3cff 0%, #7b61ff 45%, #5f3dff 100%);
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.login-left,
+.register-left {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 10vh 32px 32px;
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.illustration-card {
+  width: 100%;
+  max-width: 520px;
+  min-height: 320px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #2f54eb 0%, #4a7bff 100%);
+  color: #fff;
+  padding: 48px;
+  box-shadow: 0 20px 50px rgb(47 84 235 / 25%);
+
+  h2 {
+    margin: 0 0 12px;
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  p {
+    margin: 0;
+    font-size: 16px;
+    opacity: 0.9;
+  }
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.login-right,
+.register-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.login-card,
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 14px;
+  background: #fff;
+  border: none;
+  box-shadow: 0 16px 40px rgb(15 23 42 / 22%);
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.auth-tabs {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.tab {
+  cursor: pointer;
+  color: var(--el-text-color-secondary);
+  transition: color 0.2s;
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.tab:hover {
+  color: var(--el-color-primary);
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.tab.active {
+  color: var(--el-color-primary);
+}
+
+/* 引用文件: src/views/Login/LoginView.vue */
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+.action-row {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* 引用文件: src/views/Login/LoginView.vue, src/views/Login/RegisterView.vue */
+@media (max-width: 960px) {
+  .login-page,
+  .register-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-left,
+  .register-left {
+    display: none;
+  }
+}

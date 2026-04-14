@@ -36,15 +36,4 @@ const appStore = useAppStore()
   </div>
 </template>
 
-<style scoped lang="scss">
-.home-intro {
-  margin: 0;
-  font-size: 14px;
-  color: var(--el-text-color-secondary);
-
-  span {
-    font-weight: 600;
-    color: var(--el-color-primary);
-  }
-}
-</style>
+<style scoped lang="scss" src="../../views.scss"></style>
